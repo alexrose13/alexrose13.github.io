@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<!-- TODO: add a link to a phone-free PDF of the CV once it is in files/ (e.g., [Download PDF]({{ base_path }}/files/Alexander_Rose_CV.pdf)). -->
+[Download CV (PDF)]({{ base_path }}/files/Alexander_Rose_CV.pdf)
 
 Research Interests
 ======
