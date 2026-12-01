@@ -8,4 +8,4 @@ date: 2026-12-04
 location: "Philadelphia"
 ---
 
-Joseph, J. and Rose, A. Presented by J. Joseph at the Wharton Corporate Strategy and Innovation Conference, Mack Institute, University of Pennsylvania, Philadelphia, December 4, 2026.
+Joint work with J. Joseph, who presented it at the Wharton Corporate Strategy and Innovation Conference, Mack Institute, University of Pennsylvania, Philadelphia, December 4, 2026.

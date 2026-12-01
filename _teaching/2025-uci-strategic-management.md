@@ -8,7 +8,7 @@ date: 2025-01-01
 years: "2025 – present"
 ---
 
-Graduate Teaching Assistant for Strategic Management (MGMT 210), the MBA core course, including the EMBA residential. I co-designed ClassChat (weekly AI-assisted strategy analysis), the AI-enabled interactive cases below, and [Meridian Devices](/publication/meridian-devices), a multi-agent product-development system.
+Graduate Teaching Assistant for Strategic Management (MGMT 210), the MBA core course, including the EMBA residential. With the faculty, I co-designed ClassChat (weekly AI-assisted strategy analysis), [Meridian Devices](/publication/meridian-devices) (a multi-agent product-development system), and the AI-enabled interactive cases below.
 
 AI-enabled interactive cases:
 

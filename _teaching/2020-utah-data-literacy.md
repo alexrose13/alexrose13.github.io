@@ -8,4 +8,4 @@ date: 2020-01-01
 years: "2020 – 2021"
 ---
 
-Adjunct Faculty for curriculum design in data literacy and analysis with the Kahlert Initiative on Technology at the David Eccles School of Business.
+Designed curriculum in data literacy and analysis for the Kahlert Initiative on Technology.

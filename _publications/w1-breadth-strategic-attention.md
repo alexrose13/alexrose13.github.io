@@ -6,4 +6,4 @@ permalink: /publication/breadth-strategic-attention
 status: "Joseph, J., Rose, A., Yin, H., Choudhary, V., and Abhishek, V."
 ---
 
-Working paper comparing the breadth of executive strategic attention of LLM agents and human planners in corporate strategic planning. Data collected; theory development in progress.
+This paper compares the breadth of strategic attention among LLM agents and human planners in corporate strategic planning. Data collection is complete, and theory development is in progress.
