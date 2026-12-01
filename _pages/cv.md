@@ -32,7 +32,7 @@ Education
 
 Papers Under Review
 ======
-* Rose, A. and Joseph, J. "[Measuring Exploration and Exploitation in Organizational Text with Open System One Models]({{ base_path }}/publication/measuring-exploration-exploitation)." Stage 1 proposal under review, *Organization Science* special issue, AI-Enabled Frontiers in Organizational Science. Code and models: [github.com/alexrose13/measuring-ee-open-system-one-models](https://github.com/alexrose13/measuring-ee-open-system-one-models)
+* Rose, A. and Joseph, J. "[Measuring Exploration and Exploitation in Organizational Text with Open System One Models]({{ base_path }}/publication/measuring-exploration-exploitation)." Stage 1 proposal under review, *Organization Science* special issue, AI-Enabled Frontiers in Organizational Science. Code and models: [github.com/alexrose13/measuring-ee-open-system-one-models](https://github.com/alexrose13/measuring-ee-open-system-one-models){:target="_blank" rel="noopener"}
 
 Working Papers and Works-in-Progress
 ======
