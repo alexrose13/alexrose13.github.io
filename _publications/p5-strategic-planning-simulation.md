@@ -1,8 +1,8 @@
 ---
-title: "Project Socrates"
+title: "Strategic Planning Simulation"
 collection: publications
 category: projects
-permalink: /publication/project-socrates
+permalink: /publication/strategic-planning-simulation
 status: "With J. Joseph, H. Yin, V. Choudhary, and V. Abhishek"
 ---
 
